@@ -27,9 +27,7 @@ Se diseñó e implementó una arquitectura ELT (Extract, Load, Transform) Medall
 
 ---
 
-## Fases del Pipeline de Datos (Data Engineering Lifecycle)
-
-Para este desarrollo, el ciclo de vida del dato se estructuró en cuatro fases orientadas a la ingeniería y escalabilidad del sistema:
+## Fases del Pipeline de Datos
 
 ### 1. Fase de Extracción Local y Enmascaramiento (Ingestion & Masking)
 * **Entorno:** Servidor local, Python, Pandas, Docker.
