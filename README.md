@@ -20,7 +20,7 @@ La tarea empresarial consistió en diseñar una infraestructura en la nube que p
 Se diseñó e implementó una arquitectura ELT (Extract, Load, Transform) Medallion. El flujo comienza con procesamiento *on-premise* para garantizar la seguridad inicial de los datos, seguido de un entorno *serverless* en Google Cloud Platform (GCP) para la ingesta, almacenamiento y modelado analítico.
 
 <p align="center">
-  <img src="assets/images/arquitectura_elt_ministerio.png" alt="Diagrama de Arquitectura ELT: MySQL a BigQuery" width="90%">
+  <img src="images/arquitectura_elt_ministerio.png" alt="Diagrama de Arquitectura ELT: MySQL a BigQuery" width="90%">
   <br>
   <em>Diagrama de Arquitectura: Flujo de datos desde la extracción local hasta la visualización en Looker.</em>
 </p>
